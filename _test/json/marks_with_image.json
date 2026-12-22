@@ -1,0 +1,158 @@
+{
+    "type": "doc",
+    "content": [
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "Old version: ",
+                    "marks": [
+                        {
+                            "type": "deleted"
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "attrs": {
+                        "src": "/lib/exe/fetch.php?media=wiki:dokuwiki-128.png",
+                        "class": "media",
+                        "title": "Manual",
+                        "id": "wiki:dokuwiki-128.png",
+                        "linking": "details",
+                        "data-resolvedHtml": "<a href=\"/lib/exe/detail.php?id=wiki%3Asyntax&amp;media=wiki:dokuwiki-128.png\" class=\"media\" title=\"wiki:dokuwiki-128.png\"><img src=\"/lib/exe/fetch.php?media=wiki:dokuwiki-128.png\" class=\"media\" loading=\"lazy\" title=\"Manual\" alt=\"Manual\" /></a>"
+                    },
+                    "marks": [
+                        {
+                            "type": "deleted"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "image",
+                    "attrs": {
+                        "src": "/lib/exe/fetch.php?media=wiki:dokuwiki-128.png",
+                        "class": "media",
+                        "title": "Manual",
+                        "id": "wiki:dokuwiki-128.png",
+                        "linking": "details",
+                        "data-resolvedHtml": "<a href=\"/lib/exe/detail.php?id=wiki%3Asyntax&amp;media=wiki:dokuwiki-128.png\" class=\"media\" title=\"wiki:dokuwiki-128.png\"><img src=\"/lib/exe/fetch.php?media=wiki:dokuwiki-128.png\" class=\"media\" loading=\"lazy\" title=\"Manual\" alt=\"Manual\" /></a>"
+                    },
+                    "marks": [
+                        {
+                            "type": "strong"
+                        }
+                    ]
+                },
+                {
+                    "type": "text",
+                    "text": " for the new version",
+                    "marks": [
+                        {
+                            "type": "strong"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "image",
+                    "attrs": {
+                        "src": "/lib/exe/fetch.php?media=wiki:dokuwiki-128.png",
+                        "class": "media",
+                        "title": "Manual",
+                        "id": "wiki:dokuwiki-128.png",
+                        "linking": "details",
+                        "data-resolvedHtml": "<a href=\"/lib/exe/detail.php?id=wiki%3Asyntax&amp;media=wiki:dokuwiki-128.png\" class=\"media\" title=\"wiki:dokuwiki-128.png\"><img src=\"/lib/exe/fetch.php?media=wiki:dokuwiki-128.png\" class=\"media\" loading=\"lazy\" title=\"Manual\" alt=\"Manual\" /></a>"
+                    },
+                    "marks": [
+                        {
+                            "type": "strong"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "see ",
+                    "marks": [
+                        {
+                            "type": "strong"
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "attrs": {
+                        "src": "/lib/exe/fetch.php?media=wiki:dokuwiki-128.png",
+                        "class": "media",
+                        "title": "Manual",
+                        "id": "wiki:dokuwiki-128.png",
+                        "linking": "details",
+                        "data-resolvedHtml": "<a href=\"/lib/exe/detail.php?id=wiki%3Asyntax&amp;media=wiki:dokuwiki-128.png\" class=\"media\" title=\"wiki:dokuwiki-128.png\"><img src=\"/lib/exe/fetch.php?media=wiki:dokuwiki-128.png\" class=\"media\" loading=\"lazy\" title=\"Manual\" alt=\"Manual\" /></a>"
+                    },
+                    "marks": [
+                        {
+                            "type": "strong"
+                        }
+                    ]
+                },
+                {
+                    "type": "text",
+                    "text": " here",
+                    "marks": [
+                        {
+                            "type": "strong"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "bold ",
+                    "marks": [
+                        {
+                            "type": "strong"
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "attrs": {
+                        "src": "/lib/exe/fetch.php?media=wiki:dokuwiki-128.png",
+                        "class": "media",
+                        "title": "Manual",
+                        "id": "wiki:dokuwiki-128.png",
+                        "linking": "details",
+                        "data-resolvedHtml": "<a href=\"/lib/exe/detail.php?id=wiki%3Asyntax&amp;media=wiki:dokuwiki-128.png\" class=\"media\" title=\"wiki:dokuwiki-128.png\"><img src=\"/lib/exe/fetch.php?media=wiki:dokuwiki-128.png\" class=\"media\" loading=\"lazy\" title=\"Manual\" alt=\"Manual\" /></a>"
+                    },
+                    "marks": [
+                        {
+                            "type": "strong"
+                        },
+                        {
+                            "type": "em"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

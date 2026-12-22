@@ -61,7 +61,12 @@ class ImageNode extends Node implements InlineNodeInterface
         }
 
 
-        return '{{' . $leftAlign . $this->attrs['id'] . $queryString . $rightAlign . $title . '}}';
+        $prefix = $this->textNode->getPrefixSyntax();
+        $postfix = $this->textNode->getPostfixSyntax();
+
+        return $prefix
+            . '{{' . $leftAlign . $this->attrs['id'] . $queryString . $rightAlign . $title . '}}'
+            . $postfix;
     }
 
     public static function render(

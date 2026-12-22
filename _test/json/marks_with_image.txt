@@ -1,0 +1,9 @@
+<del>Old version: {{wiki:dokuwiki-128.png|Manual}}</del>
+
+**{{wiki:dokuwiki-128.png|Manual}} for the new version**
+
+**{{wiki:dokuwiki-128.png|Manual}}**
+
+**see {{wiki:dokuwiki-128.png|Manual}} here**
+
+**bold //{{wiki:dokuwiki-128.png|Manual}}//**
