@@ -1,7 +1,7 @@
 base   prosemirror
-author Andreas Gohr
-email  gohr@cosmocode.de
-date   2026-12-14
+author Michael Große, Andreas Gohr, Anna Dabrowska
+email  dokuwiki@cosmocode.de
+date   2026-12-22
 name   prosemirror plugin
 desc   A WYSIWYG editor for DokuWiki
 url    https://www.dokuwiki.org/plugin:prosemirror
