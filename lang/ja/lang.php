@@ -100,7 +100,7 @@ $lang['js']['label:redo'] = 'やり直し';
 
 $lang['js']['label:rss url'] = 'RSSフィードのURL';
 $lang['js']['label:rss nOfItems'] = '表示する最大項目数';
-$lang['js']['label:rss reverse'] = 'フィードの新しい項目を先に表示';
+$lang['js']['label:rss reverse'] = 'フィードの最後の項目から順に表示';
 $lang['js']['label:rss author'] = '項目の作成者名を表示';
 $lang['js']['label:rss date'] = '項目の日付を表示';
 $lang['js']['label:rss details'] = '項目の説明を表示';
