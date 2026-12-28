@@ -7,7 +7,9 @@
 import { schema as schemaBasic } from '../dist/prosemirror.js';
 import { tableNodes } from '../dist/prosemirror.js';
 import { bulletList, listItem, orderedList } from '../dist/prosemirror.js';
-import { getLinkText, linkToDOM, parseLinkAttributes } from './linkHelpers.js';
+import {
+    DOKUWIKI_IMAGE_SELECTOR, getLinkText, linkToDOM, parseLinkAttributes, parsePastedLink,
+} from './linkHelpers.js';
 
 export default function getSpec() {
     let { nodes, marks } = schemaBasic.spec;
@@ -112,7 +114,7 @@ export default function getSpec() {
     delete imageNode.attrs.src;
     imageNode.parseDOM = [
         {
-            tag: 'img.media,img.medialeft,img.mediacenter,img.mediaright', // FIXME: handle a.media as well
+            tag: DOKUWIKI_IMAGE_SELECTOR, // FIXME: handle a.media as well
             getAttrs: function getAttrs(dom) {
                 const src = dom.getAttribute('src');
                 const dokuWikiFetch = `${DOKU_BASE}lib/exe/fetch.php`;
@@ -206,6 +208,13 @@ export default function getSpec() {
                 createRelativeID: window.dw_linkwiz ? window.dw_linkwiz.constructor.createRelativeID : null,
                 parseHtml: html => new window.DOMParser().parseFromString(html, 'text/html'),
             }),
+        }, {
+            // Links from web pages and other programs. The rule above has the default priority
+            // of 50, so it wins for links copied in the editor. When it returns false, e.g. for
+            // an unknown data-type, ProseMirror tries this rule.
+            tag: 'a[href]',
+            priority: 40,
+            getAttrs: dom => parsePastedLink(dom, JSINFO.URL_SCHEMES),
         }],
         leafText: node => getLinkText(node.attrs),
     });

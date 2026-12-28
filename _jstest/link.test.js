@@ -194,6 +194,11 @@ test('an external link with a scheme that is not allowed has no href', () => {
     assert.equal(getLinkDisplayAttributes(ok, undefined).href, false);
 });
 
+test('a Windows share gets the same href as from core\'s renderer', () => {
+    const attrs = { 'data-type': 'other', 'data-inner': '\\\\server\\share\\my doc' };
+    assert.equal(getLinkDisplayAttributes(attrs, SCHEMES).href, 'file://///server/share/my doc');
+});
+
 test('a resolved URL is used only for interwiki links', () => {
     const resolvedUrl = 'https://example.com/';
     const ext = { 'data-type': 'externallink', 'data-inner': 'javascript://x', 'data-resolvedUrl': resolvedUrl };
